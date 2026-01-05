@@ -1,0 +1,501 @@
+customer_id,age,gender,region,total_spend,purchase_frequency,avg_order_value,last_purchase_days,customer_segment
+C0001,56,Male,Colombo,116925,31,7592,68,Regular
+C0002,46,Male,Kurunegala,274446,32,7795,68,Regular
+C0003,32,Male,Gampaha,96358,12,7798,8,Regular
+C0004,60,Male,Kurunegala,77057,8,9036,2,Occasional
+C0005,25,Male,Galle,298294,8,5355,86,Occasional
+C0006,38,Female,Gampaha,296569,28,8887,41,Occasional
+C0007,56,Male,Matara,284726,20,10961,55,Occasional
+C0008,36,Male,Colombo,308176,7,8827,16,Regular
+C0009,40,Male,Kandy,32198,11,11737,62,Low Value
+C0010,28,Female,Jaffna,214466,20,7719,48,Premium
+C0011,28,Female,Colombo,197292,16,3593,30,Regular
+C0012,41,Male,Colombo,174931,4,7839,12,Occasional
+C0013,53,Female,Galle,192491,6,10394,35,Low Value
+C0014,57,Male,Matara,290910,22,6493,11,Premium
+C0015,41,Male,Jaffna,53236,26,9164,64,Premium
+C0016,20,Female,Gampaha,117955,3,5672,50,Regular
+C0017,39,Male,Gampaha,246586,14,7200,85,Occasional
+C0018,19,Female,Gampaha,133145,11,3016,21,Occasional
+C0019,41,Female,Kurunegala,176430,18,6191,69,Low Value
+C0020,61,Male,Kurunegala,260785,12,3392,48,Low Value
+C0021,47,Male,Kandy,124914,23,11616,20,Regular
+C0022,55,Female,Jaffna,237990,12,9272,67,Regular
+C0023,19,Male,Gampaha,44596,13,3571,44,Regular
+C0024,38,Male,Kurunegala,162351,25,6631,33,Premium
+C0025,50,Male,Kandy,224269,19,9172,73,Regular
+C0026,29,Female,Matara,168155,8,10177,61,Occasional
+C0027,39,Female,Kandy,150674,29,11433,9,Occasional
+C0028,61,Male,Kurunegala,287529,32,6897,68,Premium
+C0029,42,Female,Galle,270469,18,11123,35,Low Value
+C0030,44,Female,Galle,286713,6,5279,81,Premium
+C0031,59,Female,Gampaha,49063,18,11980,88,Premium
+C0032,45,Female,Galle,97642,19,10451,65,Low Value
+C0033,33,Female,Gampaha,120093,22,11906,8,Regular
+C0034,32,Male,Gampaha,247215,32,3775,45,Premium
+C0035,64,Male,Kurunegala,212992,3,9869,87,Regular
+C0036,61,Male,Galle,189601,28,5247,47,Premium
+C0037,20,Female,Gampaha,65954,10,10088,40,Premium
+C0038,54,Female,Jaffna,57856,29,3078,76,Occasional
+C0039,24,Male,Matara,32573,15,11080,54,Occasional
+C0040,38,Female,Kandy,65367,33,10099,76,Premium
+C0041,26,Male,Kandy,267804,7,6926,46,Regular
+C0042,56,Male,Kurunegala,53752,12,10340,47,Low Value
+C0043,35,Male,Galle,347173,30,10083,15,Low Value
+C0044,21,Female,Galle,178757,21,9230,19,Regular
+C0045,42,Female,Gampaha,343837,31,7940,26,Premium
+C0046,31,Male,Colombo,146739,24,6271,52,Premium
+C0047,26,Male,Gampaha,348105,20,6456,22,Regular
+C0048,43,Male,Matara,268009,4,10788,21,Low Value
+C0049,19,Male,Jaffna,286028,28,11599,51,Occasional
+C0050,37,Female,Kandy,237980,20,10650,38,Premium
+C0051,45,Female,Gampaha,286609,24,5711,20,Low Value
+C0052,64,Male,Colombo,348277,32,4668,29,Occasional
+C0053,24,Male,Colombo,218456,34,3147,51,Low Value
+C0054,61,Female,Gampaha,61653,2,9420,4,Regular
+C0055,25,Female,Kurunegala,187729,15,3365,55,Premium
+C0056,64,Male,Kandy,258504,34,7531,71,Occasional
+C0057,52,Male,Kurunegala,151829,6,8330,28,Occasional
+C0058,31,Male,Jaffna,158377,12,8510,4,Regular
+C0059,34,Female,Colombo,31622,3,11754,22,Premium
+C0060,53,Female,Colombo,78756,18,11964,76,Low Value
+C0061,57,Female,Matara,70809,21,9493,45,Occasional
+C0062,21,Male,Jaffna,46725,15,8439,67,Occasional
+C0063,19,Male,Colombo,222468,33,9511,86,Premium
+C0064,23,Female,Jaffna,81226,26,10504,66,Occasional
+C0065,59,Female,Kandy,111182,8,4246,88,Low Value
+C0066,21,Male,Galle,59402,30,6839,34,Regular
+C0067,46,Female,Colombo,34263,23,11551,55,Regular
+C0068,35,Female,Matara,257595,14,5376,1,Low Value
+C0069,43,Male,Kandy,207900,14,6009,72,Premium
+C0070,61,Female,Gampaha,77924,2,4827,87,Low Value
+C0071,51,Male,Jaffna,254137,5,9979,38,Regular
+C0072,27,Male,Gampaha,327881,14,11569,6,Occasional
+C0073,53,Male,Kurunegala,190445,25,7285,86,Regular
+C0074,31,Male,Kandy,197469,20,9910,25,Occasional
+C0075,48,Male,Gampaha,131371,2,11561,82,Premium
+C0076,32,Male,Colombo,68709,6,5196,17,Regular
+C0077,25,Male,Jaffna,222192,17,6747,61,Regular
+C0078,31,Female,Galle,180322,25,11843,12,Regular
+C0079,40,Male,Kandy,51172,28,8978,6,Regular
+C0080,57,Male,Colombo,41555,2,8607,27,Low Value
+C0081,38,Female,Matara,83276,5,3769,8,Occasional
+C0082,33,Female,Kurunegala,87492,1,3780,83,Premium
+C0083,62,Female,Jaffna,214074,12,9303,65,Low Value
+C0084,35,Male,Kandy,286010,23,6983,57,Regular
+C0085,64,Female,Kandy,252320,31,11714,40,Premium
+C0086,41,Male,Galle,41046,11,3521,14,Low Value
+C0087,43,Male,Galle,258071,10,10569,35,Regular
+C0088,42,Male,Matara,214374,3,8784,48,Occasional
+C0089,62,Male,Kurunegala,296997,14,7583,84,Regular
+C0090,58,Female,Matara,150900,16,8946,56,Low Value
+C0091,46,Female,Colombo,89129,10,7941,49,Low Value
+C0092,32,Male,Colombo,267091,29,9267,13,Regular
+C0093,62,Male,Matara,235550,10,10128,61,Premium
+C0094,18,Male,Kurunegala,274883,12,5461,49,Regular
+C0095,42,Female,Matara,144130,30,3685,46,Regular
+C0096,24,Male,Kurunegala,176922,1,5160,62,Low Value
+C0097,26,Male,Kurunegala,151789,5,10031,8,Regular
+C0098,41,Female,Gampaha,185130,20,8341,43,Occasional
+C0099,18,Female,Jaffna,206492,8,3038,20,Premium
+C0100,61,Male,Kurunegala,68890,12,7875,39,Premium
+C0101,25,Female,Galle,96017,1,4256,85,Regular
+C0102,41,Female,Kurunegala,208376,20,10697,49,Premium
+C0103,28,Male,Kurunegala,193993,28,5196,64,Low Value
+C0104,34,Female,Kurunegala,162596,12,10165,62,Regular
+C0105,25,Male,Gampaha,130424,28,3301,54,Occasional
+C0106,52,Female,Gampaha,307192,15,10527,9,Premium
+C0107,52,Male,Colombo,198976,6,9381,88,Occasional
+C0108,50,Male,Gampaha,347056,20,3646,37,Regular
+C0109,22,Male,Galle,64008,14,11789,49,Premium
+C0110,59,Female,Galle,235738,2,11853,41,Low Value
+C0111,56,Male,Gampaha,113559,9,7330,17,Occasional
+C0112,58,Female,Matara,85337,20,10003,88,Regular
+C0113,45,Male,Jaffna,305494,26,6537,21,Occasional
+C0114,24,Male,Gampaha,54354,29,7558,51,Occasional
+C0115,26,Female,Kurunegala,75186,1,9579,59,Occasional
+C0116,25,Male,Kandy,58145,6,11474,39,Low Value
+C0117,29,Male,Jaffna,116123,5,7082,55,Premium
+C0118,51,Female,Jaffna,236258,33,7183,41,Regular
+C0119,50,Male,Galle,246541,14,11652,39,Low Value
+C0120,40,Male,Jaffna,50581,12,6754,13,Occasional
+C0121,41,Male,Gampaha,118929,20,4724,64,Occasional
+C0122,54,Male,Kurunegala,315195,24,4376,11,Low Value
+C0123,52,Female,Kurunegala,81474,34,11706,19,Occasional
+C0124,61,Female,Colombo,121748,25,11894,11,Occasional
+C0125,57,Male,Kurunegala,155995,29,4653,77,Occasional
+C0126,39,Female,Kurunegala,275690,31,5066,46,Regular
+C0127,44,Male,Galle,299104,23,3022,45,Occasional
+C0128,52,Female,Kurunegala,210553,20,5460,1,Regular
+C0129,18,Male,Colombo,66408,23,8926,40,Regular
+C0130,52,Male,Kandy,289568,16,9251,19,Regular
+C0131,54,Male,Gampaha,349278,8,10295,76,Regular
+C0132,64,Male,Galle,181563,21,6300,72,Regular
+C0133,31,Male,Kandy,162413,1,9279,72,Premium
+C0134,20,Male,Galle,205695,8,11553,61,Regular
+C0135,18,Female,Matara,120327,29,10353,12,Regular
+C0136,22,Male,Jaffna,232503,32,6727,61,Premium
+C0137,43,Female,Matara,173326,5,9272,33,Regular
+C0138,31,Male,Kurunegala,212932,22,8995,45,Occasional
+C0139,56,Female,Kandy,41344,34,3514,69,Occasional
+C0140,44,Female,Kurunegala,97957,1,3448,8,Low Value
+C0141,26,Female,Jaffna,135423,26,9019,25,Premium
+C0142,32,Male,Galle,176968,10,8343,46,Regular
+C0143,32,Male,Jaffna,216833,30,11033,87,Premium
+C0144,43,Female,Colombo,223624,18,5520,30,Regular
+C0145,59,Male,Jaffna,281147,17,6081,47,Occasional
+C0146,30,Female,Colombo,107454,26,4428,87,Low Value
+C0147,49,Male,Jaffna,287594,8,6967,49,Regular
+C0148,56,Female,Gampaha,67641,12,9445,47,Regular
+C0149,49,Female,Colombo,59711,27,5159,84,Premium
+C0150,21,Male,Kandy,173254,8,8132,82,Occasional
+C0151,47,Female,Kurunegala,117833,25,5547,18,Regular
+C0152,54,Male,Kurunegala,348420,4,5979,66,Regular
+C0153,40,Female,Matara,311685,33,5649,68,Regular
+C0154,56,Female,Kurunegala,74813,1,11505,33,Regular
+C0155,62,Male,Galle,198270,19,6083,36,Regular
+C0156,32,Male,Gampaha,169892,31,4037,82,Occasional
+C0157,60,Male,Jaffna,316214,16,6489,19,Regular
+C0158,46,Female,Matara,234615,14,10604,28,Regular
+C0159,53,Male,Galle,71786,5,10544,40,Premium
+C0160,30,Female,Galle,256006,26,5634,84,Premium
+C0161,49,Female,Colombo,260876,28,6983,76,Occasional
+C0162,24,Male,Kurunegala,328206,2,4778,15,Occasional
+C0163,39,Male,Kandy,343715,6,10902,41,Premium
+C0164,45,Female,Kandy,317654,9,8110,39,Regular
+C0165,19,Female,Matara,311570,33,8189,2,Premium
+C0166,59,Male,Gampaha,67265,25,10378,63,Low Value
+C0167,62,Male,Kandy,279321,13,4124,29,Regular
+C0168,23,Male,Jaffna,96150,9,3697,74,Premium
+C0169,45,Male,Kandy,117312,13,5179,66,Premium
+C0170,45,Male,Matara,119613,31,8251,51,Occasional
+C0171,61,Female,Kandy,344519,11,4929,75,Regular
+C0172,61,Female,Jaffna,151826,4,4013,77,Regular
+C0173,37,Female,Colombo,65435,34,3226,10,Low Value
+C0174,47,Female,Gampaha,240017,4,10321,14,Regular
+C0175,28,Male,Matara,164055,19,4828,82,Regular
+C0176,45,Male,Colombo,181734,6,10909,51,Premium
+C0177,42,Male,Colombo,315654,34,8588,73,Occasional
+C0178,56,Female,Colombo,239259,18,5023,39,Occasional
+C0179,50,Female,Galle,202070,13,7966,28,Low Value
+C0180,18,Male,Gampaha,124071,23,8891,3,Occasional
+C0181,44,Male,Kurunegala,298784,19,4080,84,Occasional
+C0182,30,Female,Gampaha,336691,11,8036,70,Regular
+C0183,58,Female,Galle,346764,1,5563,27,Occasional
+C0184,20,Male,Kurunegala,176389,24,6292,2,Premium
+C0185,56,Male,Gampaha,145608,7,6586,38,Premium
+C0186,23,Female,Colombo,299708,25,7431,3,Regular
+C0187,25,Male,Matara,188417,21,9841,16,Premium
+C0188,44,Male,Kurunegala,143824,15,9643,40,Regular
+C0189,26,Male,Jaffna,284444,1,6959,2,Regular
+C0190,54,Female,Jaffna,109273,12,3161,81,Low Value
+C0191,50,Female,Kandy,241837,7,3593,41,Occasional
+C0192,59,Female,Kurunegala,140017,15,6390,12,Regular
+C0193,61,Female,Matara,153618,21,8997,35,Premium
+C0194,41,Female,Galle,155341,19,9354,65,Occasional
+C0195,32,Female,Colombo,321574,29,3663,55,Premium
+C0196,49,Female,Kandy,236604,25,3541,45,Regular
+C0197,49,Male,Jaffna,57788,33,8433,79,Low Value
+C0198,41,Male,Galle,256577,32,8093,85,Premium
+C0199,58,Male,Galle,69974,26,3867,62,Regular
+C0200,29,Male,Colombo,46371,11,11623,49,Occasional
+C0201,56,Male,Kurunegala,337228,8,8469,25,Regular
+C0202,19,Male,Jaffna,212256,14,9256,23,Low Value
+C0203,20,Male,Matara,103972,10,4169,24,Regular
+C0204,54,Female,Galle,223259,2,3830,38,Occasional
+C0205,34,Female,Colombo,305128,9,4651,28,Occasional
+C0206,19,Male,Matara,325183,3,4136,21,Premium
+C0207,19,Male,Kurunegala,115431,21,5810,54,Regular
+C0208,45,Female,Jaffna,135373,26,11667,18,Occasional
+C0209,40,Male,Kurunegala,211144,8,4019,36,Occasional
+C0210,54,Male,Galle,316718,2,8237,45,Premium
+C0211,49,Female,Matara,280195,6,4283,73,Low Value
+C0212,50,Male,Matara,173748,28,3659,53,Occasional
+C0213,18,Female,Matara,62733,29,5010,30,Low Value
+C0214,36,Male,Galle,246752,26,11590,60,Low Value
+C0215,19,Female,Galle,32050,25,4733,32,Premium
+C0216,61,Female,Kurunegala,139996,12,5125,67,Regular
+C0217,43,Female,Kandy,63933,5,5171,67,Occasional
+C0218,49,Male,Kurunegala,54951,34,11266,28,Regular
+C0219,23,Female,Jaffna,62413,15,6471,44,Occasional
+C0220,49,Male,Colombo,195873,15,8624,79,Premium
+C0221,21,Male,Matara,216691,23,11691,41,Premium
+C0222,28,Male,Kandy,218847,6,11329,63,Occasional
+C0223,34,Male,Colombo,251888,21,5097,23,Premium
+C0224,55,Female,Kandy,291044,23,8068,75,Regular
+C0225,41,Female,Gampaha,251165,16,9397,48,Occasional
+C0226,22,Male,Kurunegala,273662,15,5757,32,Occasional
+C0227,51,Male,Galle,196472,25,6920,57,Occasional
+C0228,23,Female,Matara,241760,11,11186,33,Regular
+C0229,39,Male,Kurunegala,152744,15,4900,24,Premium
+C0230,28,Female,Colombo,235763,4,5610,39,Regular
+C0231,33,Male,Gampaha,73001,21,9900,34,Premium
+C0232,50,Male,Gampaha,97364,13,4449,56,Regular
+C0233,26,Female,Gampaha,337172,22,11738,28,Premium
+C0234,23,Male,Colombo,268506,19,8017,37,Regular
+C0235,33,Female,Colombo,258731,34,10999,7,Occasional
+C0236,46,Male,Colombo,161878,14,9052,68,Regular
+C0237,20,Male,Colombo,217710,4,5096,37,Premium
+C0238,37,Male,Gampaha,158301,27,11895,56,Low Value
+C0239,53,Female,Gampaha,190829,29,9404,65,Premium
+C0240,36,Male,Kandy,64636,28,6331,65,Low Value
+C0241,43,Male,Kurunegala,241169,8,10462,47,Regular
+C0242,20,Male,Matara,209352,16,8105,20,Premium
+C0243,36,Male,Galle,316406,30,5978,19,Occasional
+C0244,37,Female,Gampaha,223283,18,5839,29,Occasional
+C0245,49,Female,Galle,275596,2,6384,74,Occasional
+C0246,24,Male,Kurunegala,333988,13,3685,60,Premium
+C0247,58,Female,Kurunegala,332186,4,10531,18,Low Value
+C0248,50,Male,Galle,91665,26,7283,35,Premium
+C0249,57,Male,Gampaha,276584,25,10736,43,Low Value
+C0250,56,Male,Galle,146953,30,10710,11,Premium
+C0251,35,Female,Kandy,188448,11,4619,49,Premium
+C0252,57,Female,Jaffna,216626,7,9868,38,Occasional
+C0253,18,Female,Gampaha,175271,31,4431,64,Regular
+C0254,28,Female,Gampaha,148533,10,7713,69,Occasional
+C0255,45,Female,Matara,103781,13,7998,8,Regular
+C0256,42,Female,Colombo,96262,31,3162,34,Low Value
+C0257,40,Female,Jaffna,338744,7,4974,48,Low Value
+C0258,48,Female,Kurunegala,106898,20,6291,56,Low Value
+C0259,47,Female,Gampaha,179369,4,11461,76,Occasional
+C0260,59,Male,Galle,60448,7,3631,65,Occasional
+C0261,52,Female,Jaffna,318316,1,3905,31,Regular
+C0262,24,Female,Matara,37657,13,5014,4,Premium
+C0263,33,Female,Kurunegala,286689,22,10896,50,Occasional
+C0264,43,Female,Colombo,189903,21,3204,69,Regular
+C0265,19,Female,Colombo,37906,22,3581,30,Occasional
+C0266,18,Female,Matara,84028,28,8675,88,Premium
+C0267,29,Female,Matara,299431,9,8347,59,Premium
+C0268,22,Female,Galle,325804,26,5643,67,Premium
+C0269,54,Female,Gampaha,220792,9,11017,75,Premium
+C0270,49,Female,Colombo,132979,15,5297,45,Low Value
+C0271,26,Female,Kurunegala,64701,10,3874,4,Premium
+C0272,58,Male,Jaffna,113300,24,8560,26,Regular
+C0273,52,Male,Kurunegala,271249,8,3689,27,Occasional
+C0274,36,Female,Kandy,178746,24,7000,46,Premium
+C0275,33,Female,Kandy,113560,16,3671,64,Low Value
+C0276,20,Male,Matara,272615,26,10927,51,Regular
+C0277,37,Female,Galle,73642,27,4171,50,Occasional
+C0278,41,Male,Kandy,309746,4,8591,6,Occasional
+C0279,50,Male,Colombo,118801,24,9342,59,Regular
+C0280,41,Male,Kurunegala,318075,19,4449,15,Regular
+C0281,28,Male,Kurunegala,124377,10,5539,30,Occasional
+C0282,25,Male,Matara,321336,25,6959,42,Occasional
+C0283,53,Female,Gampaha,338686,18,9285,37,Premium
+C0284,55,Male,Gampaha,334664,19,8432,42,Low Value
+C0285,57,Female,Jaffna,342250,10,7260,35,Occasional
+C0286,37,Female,Matara,111121,33,5361,87,Premium
+C0287,52,Male,Jaffna,55559,5,9164,6,Premium
+C0288,42,Male,Gampaha,63742,34,6670,68,Occasional
+C0289,52,Female,Matara,182826,33,4753,18,Regular
+C0290,42,Male,Matara,165044,21,11100,73,Premium
+C0291,46,Male,Matara,142217,17,4938,29,Premium
+C0292,35,Female,Gampaha,71873,22,11562,77,Regular
+C0293,63,Female,Jaffna,164092,15,8976,59,Occasional
+C0294,35,Male,Jaffna,333899,28,9588,47,Occasional
+C0295,19,Female,Matara,116988,7,11616,17,Occasional
+C0296,52,Male,Kandy,75648,32,9304,22,Regular
+C0297,33,Male,Galle,155991,11,10345,68,Low Value
+C0298,58,Male,Gampaha,32396,10,10875,69,Regular
+C0299,53,Female,Galle,114082,9,9633,37,Occasional
+C0300,50,Female,Galle,158322,14,3597,49,Occasional
+C0301,21,Female,Jaffna,162663,13,6062,13,Premium
+C0302,50,Female,Jaffna,41303,25,5336,34,Occasional
+C0303,31,Female,Kandy,191633,2,3572,86,Low Value
+C0304,38,Male,Galle,279690,7,10521,53,Premium
+C0305,37,Male,Galle,289820,21,9171,87,Low Value
+C0306,25,Male,Matara,129616,18,10097,51,Regular
+C0307,24,Male,Jaffna,116231,3,5090,3,Regular
+C0308,20,Female,Galle,299458,11,9566,42,Occasional
+C0309,34,Male,Kurunegala,49623,24,7624,32,Premium
+C0310,50,Female,Kandy,228747,19,4633,51,Regular
+C0311,29,Male,Kurunegala,135228,4,4517,85,Occasional
+C0312,39,Female,Kurunegala,212828,26,6648,46,Low Value
+C0313,39,Female,Gampaha,187364,32,4537,21,Occasional
+C0314,63,Male,Gampaha,99274,33,6137,44,Premium
+C0315,47,Male,Kandy,163541,3,9985,11,Occasional
+C0316,55,Male,Kurunegala,83947,9,3097,68,Regular
+C0317,55,Male,Galle,183606,8,6750,1,Regular
+C0318,62,Female,Jaffna,224692,33,11535,63,Regular
+C0319,25,Male,Kandy,78874,6,11174,24,Low Value
+C0320,44,Male,Matara,79708,4,11103,13,Occasional
+C0321,44,Female,Kurunegala,104553,13,8413,11,Regular
+C0322,51,Male,Kandy,98344,2,7666,51,Occasional
+C0323,38,Male,Colombo,341282,5,3610,17,Occasional
+C0324,47,Male,Colombo,215374,27,4727,82,Low Value
+C0325,50,Male,Gampaha,77638,32,4854,86,Occasional
+C0326,45,Male,Jaffna,108249,21,8055,24,Premium
+C0327,64,Female,Galle,32719,8,5324,19,Low Value
+C0328,50,Male,Jaffna,183962,8,8774,37,Low Value
+C0329,22,Male,Jaffna,72534,3,9519,85,Occasional
+C0330,36,Male,Jaffna,122241,3,4749,8,Regular
+C0331,21,Male,Jaffna,156209,22,3781,28,Regular
+C0332,52,Male,Matara,219004,6,10548,5,Occasional
+C0333,34,Female,Matara,122124,2,9823,17,Regular
+C0334,61,Male,Gampaha,121659,23,5105,36,Regular
+C0335,45,Female,Kandy,194134,2,6867,19,Premium
+C0336,47,Female,Colombo,105713,17,10193,64,Premium
+C0337,46,Male,Jaffna,248335,34,7976,11,Occasional
+C0338,63,Male,Gampaha,105418,23,5113,54,Occasional
+C0339,23,Male,Kandy,158232,30,8879,45,Low Value
+C0340,52,Male,Colombo,193038,8,6970,47,Occasional
+C0341,58,Female,Kurunegala,198383,22,10264,12,Premium
+C0342,54,Male,Galle,323719,5,4577,21,Occasional
+C0343,41,Male,Matara,288722,13,5274,11,Occasional
+C0344,46,Male,Kurunegala,162079,29,7869,5,Regular
+C0345,63,Male,Colombo,232053,31,9744,81,Regular
+C0346,48,Male,Kurunegala,106242,16,5426,56,Low Value
+C0347,52,Male,Galle,208589,30,8546,20,Occasional
+C0348,50,Female,Gampaha,59257,16,9852,41,Occasional
+C0349,38,Female,Colombo,174353,12,5551,46,Regular
+C0350,49,Male,Kurunegala,293579,17,9411,12,Low Value
+C0351,40,Male,Matara,259947,16,3007,70,Occasional
+C0352,50,Male,Matara,261758,12,11087,17,Regular
+C0353,20,Female,Kandy,121357,8,5555,19,Occasional
+C0354,35,Male,Kurunegala,187732,20,3475,26,Regular
+C0355,42,Female,Jaffna,233667,3,8416,48,Occasional
+C0356,59,Male,Kurunegala,113807,16,11676,52,Occasional
+C0357,48,Male,Gampaha,168563,30,10239,70,Premium
+C0358,20,Male,Colombo,288778,23,9710,55,Regular
+C0359,57,Male,Colombo,211264,28,8000,75,Low Value
+C0360,63,Female,Gampaha,103609,5,7654,33,Regular
+C0361,41,Female,Kurunegala,301221,20,11078,62,Regular
+C0362,49,Male,Gampaha,278512,1,9063,88,Regular
+C0363,64,Male,Galle,283973,30,5285,23,Low Value
+C0364,39,Female,Gampaha,313097,21,8223,15,Premium
+C0365,40,Female,Matara,184893,20,9971,27,Occasional
+C0366,19,Female,Gampaha,145374,6,6525,75,Low Value
+C0367,44,Female,Colombo,54860,22,5822,64,Low Value
+C0368,59,Male,Matara,182267,18,7943,81,Low Value
+C0369,19,Female,Colombo,107475,8,9530,51,Premium
+C0370,43,Male,Kandy,182499,32,3258,53,Low Value
+C0371,34,Female,Jaffna,319227,33,3282,78,Low Value
+C0372,57,Female,Colombo,248118,16,4898,82,Premium
+C0373,50,Female,Matara,349516,12,7135,51,Occasional
+C0374,26,Female,Kandy,153786,34,9629,47,Low Value
+C0375,60,Female,Colombo,37813,14,6200,4,Low Value
+C0376,56,Male,Galle,61598,33,8110,7,Low Value
+C0377,46,Male,Gampaha,287951,23,10167,35,Occasional
+C0378,59,Female,Jaffna,123106,2,3612,48,Regular
+C0379,43,Female,Colombo,319226,21,3687,73,Low Value
+C0380,52,Male,Kandy,321385,2,6690,72,Low Value
+C0381,42,Female,Galle,257286,27,11804,45,Regular
+C0382,41,Female,Kurunegala,41745,9,5307,81,Regular
+C0383,30,Male,Kandy,318173,1,10133,81,Occasional
+C0384,24,Female,Gampaha,174097,11,9509,72,Regular
+C0385,53,Female,Kandy,262732,3,8906,19,Occasional
+C0386,62,Male,Galle,175360,23,5591,63,Occasional
+C0387,37,Male,Kandy,119186,26,10183,38,Regular
+C0388,18,Male,Galle,243030,4,8248,67,Occasional
+C0389,25,Female,Colombo,229950,18,11766,59,Premium
+C0390,63,Male,Galle,71846,6,8108,69,Low Value
+C0391,33,Male,Galle,178554,22,6604,13,Regular
+C0392,31,Male,Jaffna,315555,15,3669,47,Low Value
+C0393,29,Male,Galle,344451,22,7364,61,Regular
+C0394,40,Male,Galle,314186,12,10329,31,Regular
+C0395,32,Male,Kurunegala,82930,18,4283,80,Premium
+C0396,45,Female,Colombo,278656,30,3923,22,Low Value
+C0397,51,Female,Gampaha,274459,24,4125,86,Regular
+C0398,19,Male,Jaffna,254695,30,4529,43,Regular
+C0399,49,Male,Kurunegala,325900,14,11438,67,Regular
+C0400,40,Male,Matara,83268,6,6711,54,Regular
+C0401,39,Female,Colombo,242943,3,11004,10,Regular
+C0402,42,Female,Colombo,288916,16,9274,42,Occasional
+C0403,39,Female,Matara,214403,7,6864,64,Occasional
+C0404,39,Female,Gampaha,78901,14,10833,21,Occasional
+C0405,59,Female,Galle,224488,9,9788,80,Low Value
+C0406,23,Female,Kurunegala,193268,15,3226,76,Premium
+C0407,32,Female,Kandy,297770,21,3264,66,Regular
+C0408,60,Female,Jaffna,168496,2,3645,41,Premium
+C0409,54,Female,Kandy,305001,27,10544,24,Occasional
+C0410,50,Male,Matara,271531,2,8569,35,Premium
+C0411,25,Male,Colombo,276693,18,5990,56,Premium
+C0412,61,Male,Gampaha,209362,14,5504,30,Regular
+C0413,61,Male,Colombo,56431,20,3587,57,Regular
+C0414,22,Female,Jaffna,268360,18,7079,47,Occasional
+C0415,56,Female,Colombo,56385,10,6348,35,Premium
+C0416,21,Male,Colombo,310783,25,9299,19,Regular
+C0417,23,Female,Jaffna,115530,2,6831,8,Low Value
+C0418,62,Male,Kurunegala,260983,25,11381,26,Occasional
+C0419,49,Female,Kurunegala,313707,33,4715,71,Premium
+C0420,47,Male,Jaffna,235390,31,9450,30,Premium
+C0421,64,Female,Gampaha,273373,14,8433,7,Premium
+C0422,52,Female,Matara,191779,1,4098,67,Regular
+C0423,57,Male,Colombo,200182,16,10096,65,Occasional
+C0424,33,Female,Gampaha,222860,3,5326,36,Low Value
+C0425,30,Male,Colombo,112879,6,9416,25,Low Value
+C0426,59,Male,Matara,268260,25,9980,37,Low Value
+C0427,47,Male,Kurunegala,337003,13,9763,1,Occasional
+C0428,36,Male,Gampaha,344242,34,4674,15,Low Value
+C0429,34,Female,Galle,176323,8,10950,37,Occasional
+C0430,36,Female,Galle,152413,21,11915,13,Premium
+C0431,45,Female,Galle,292670,34,9049,8,Occasional
+C0432,43,Male,Kurunegala,77837,4,4089,5,Premium
+C0433,54,Female,Kurunegala,290550,25,7578,60,Regular
+C0434,43,Male,Matara,303680,15,3155,73,Occasional
+C0435,40,Female,Colombo,58541,4,4958,1,Occasional
+C0436,26,Female,Matara,109083,12,9344,36,Low Value
+C0437,29,Female,Matara,64531,32,8779,35,Occasional
+C0438,18,Male,Kurunegala,300856,32,9144,66,Regular
+C0439,18,Female,Galle,104744,28,8063,63,Low Value
+C0440,64,Female,Kandy,282859,13,6830,23,Occasional
+C0441,51,Male,Colombo,159749,31,11831,9,Occasional
+C0442,49,Female,Kurunegala,297253,14,9659,34,Premium
+C0443,42,Male,Galle,341412,20,3441,46,Regular
+C0444,57,Female,Gampaha,261809,18,9040,78,Regular
+C0445,62,Male,Kandy,346759,29,8925,4,Low Value
+C0446,18,Male,Kandy,112503,6,10358,30,Regular
+C0447,33,Female,Kurunegala,284346,32,7628,75,Regular
+C0448,56,Male,Jaffna,115708,29,9370,72,Regular
+C0449,22,Male,Colombo,221184,2,3948,3,Premium
+C0450,39,Male,Kandy,132471,23,11179,14,Occasional
+C0451,46,Male,Kurunegala,284225,19,9115,60,Premium
+C0452,20,Male,Kurunegala,187661,31,3459,77,Premium
+C0453,29,Male,Galle,191087,5,10568,45,Low Value
+C0454,43,Female,Gampaha,190081,19,7646,34,Occasional
+C0455,33,Male,Jaffna,223118,34,3392,45,Premium
+C0456,54,Male,Colombo,187215,10,4787,61,Low Value
+C0457,39,Female,Matara,36154,25,10374,83,Regular
+C0458,46,Female,Gampaha,182876,2,4138,16,Premium
+C0459,31,Female,Gampaha,94288,11,7741,66,Regular
+C0460,45,Female,Galle,81195,31,10418,40,Low Value
+C0461,22,Female,Kandy,312725,15,9362,17,Regular
+C0462,64,Female,Kandy,322231,9,5454,34,Occasional
+C0463,47,Female,Galle,211002,23,6674,16,Regular
+C0464,63,Male,Kurunegala,194053,19,4377,60,Low Value
+C0465,22,Male,Kandy,99298,9,9701,66,Regular
+C0466,29,Female,Jaffna,338311,21,5597,66,Regular
+C0467,33,Male,Colombo,236376,9,3141,13,Regular
+C0468,43,Male,Gampaha,69499,28,5659,56,Regular
+C0469,43,Male,Gampaha,199631,7,7596,31,Regular
+C0470,38,Female,Jaffna,275198,16,8661,34,Regular
+C0471,56,Female,Kandy,272997,16,9142,39,Low Value
+C0472,53,Male,Gampaha,126347,33,8626,67,Regular
+C0473,50,Female,Matara,340931,4,11787,8,Low Value
+C0474,47,Male,Colombo,327632,4,11472,87,Premium
+C0475,54,Male,Colombo,235735,17,3423,78,Low Value
+C0476,40,Male,Gampaha,52431,29,9999,55,Occasional
+C0477,27,Male,Galle,224555,7,7249,27,Regular
+C0478,22,Female,Gampaha,152720,27,4750,53,Occasional
+C0479,53,Female,Galle,79153,28,7757,39,Low Value
+C0480,51,Female,Gampaha,298512,22,4967,65,Regular
+C0481,48,Male,Matara,206076,14,7088,17,Regular
+C0482,27,Female,Kurunegala,249724,7,7178,30,Regular
+C0483,36,Male,Colombo,86985,22,10789,53,Occasional
+C0484,49,Female,Gampaha,342213,5,5946,13,Regular
+C0485,18,Male,Matara,344470,2,8394,21,Occasional
+C0486,22,Male,Galle,138737,27,10880,19,Regular
+C0487,62,Male,Galle,242133,21,8075,53,Regular
+C0488,21,Female,Colombo,184470,15,10230,19,Regular
+C0489,33,Female,Jaffna,259465,21,4531,57,Occasional
+C0490,41,Female,Gampaha,80861,10,5990,25,Low Value
+C0491,33,Female,Kandy,242977,23,10155,86,Low Value
+C0492,19,Male,Galle,157118,5,7493,31,Low Value
+C0493,45,Female,Kurunegala,226713,1,3933,81,Occasional
+C0494,49,Female,Kurunegala,39078,13,4460,55,Regular
+C0495,44,Male,Galle,81047,21,5723,23,Occasional
+C0496,37,Male,Jaffna,349804,26,3285,32,Premium
+C0497,41,Male,Jaffna,265458,21,3264,62,Low Value
+C0498,29,Female,Matara,245048,18,9816,74,Regular
+C0499,52,Male,Kurunegala,266293,32,4762,10,Regular
+C0500,50,Male,Matara,147832,17,3040,72,Occasional
